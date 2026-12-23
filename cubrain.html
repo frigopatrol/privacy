@@ -237,6 +237,9 @@
             });
             event.target.classList.add('active');
         }
+
+        // A phone that is not in Greek sees the English text at once.
+        if (!/^el/i.test(navigator.language)) document.querySelectorAll('.lang-btn')[1].click();
     </script>
 </body>
 </html>
